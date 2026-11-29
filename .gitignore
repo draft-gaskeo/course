@@ -1,0 +1,14 @@
+node_modules/
+dist/
+public/pyodide/
+.npm-cache/
+.tmp/
+artifacts/
+.playwright/
+playwright-report/
+test-results/
+coverage/
+*.local
+.DS_Store
+
+
